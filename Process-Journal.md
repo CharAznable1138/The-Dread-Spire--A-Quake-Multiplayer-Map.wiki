@@ -9,3 +9,8 @@ As of this evening I've completed my first draft of a 2D top-down map to visuali
 **Entry 3: October 13th, 2020**
 
 I spent the better part of yesterday evening creating a basic greyboxed version of the floor plan from last week, and a little while today adding the last few touches. Basically, yesterday evening I created a three-story tower, populated it with pillars, platforms and bridges between the platforms in the areas indicated by the floor plan, and littered it with pickups in places which felt appropriate. One departure from the original floor plan is I decided to put the weapon pickups on the platforms on the second floor rather than on the ground on the first floor, as this makes them slightly harder to get to. Today I modified my bridges to give them a little dip in the middle, because the way I'm currently envisioning it, I want them to look like rickety wooden bridges. I also decided that the third floor's bridges should be noticeably thinner than the second floor's bridges to make sure the Rocket Launcher is as difficult to get to as possible. I also tried to fine-tune my ammo placement to prevent camping; shell pickups are situated far away from the super shotgun and likewise for the nailgun and the spike pickups. I'm going to record a short video showcasing all of this soon. When that video is done, you will find a link to it in Entry 4.
+
+**Entry 4: October 13th, 2020**
+
+I have finished recording the video mentioned in my previous entry, and will now provide a link as promised.
+ [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=3uzFUGdZQVk)](https://youtu.be/3uzFUGdZQVk)
