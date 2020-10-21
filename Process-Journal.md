@@ -35,20 +35,26 @@ In summary, my key takeaways from the playtest session are make the rocket launc
 In this entry, I'll be covering some changes I made to the map based on the feedback outlined in the previous entry. In the next, I'll cover more structural/architectural changes.
 
 To start off with, I added some yellow armor pickups to the top floor. This was done because one of my playtesters felt the top floor was relatively safe, and I thought this might be because challengers didn't have enough of a fighting chance against whoever currently has the launcher. I figured placing these armors would 1) grant such a fighting chance, and 2) encourage players to take the long path to the center, a move for which there was previously no incentive.
+
 **Before:**
 ![top floor pickups before](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/based%20on%20feedback/top%20floor%20before.PNG?raw=true)
+
 **After:**
 ![top floor pickups after](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/based%20on%20feedback/top%20floor%20after.PNG?raw=true)
 
 Secondly, I replaced the weapon at the center of the top floor, previously a rocket launcher, with a grenade launcher. As covered in my previous entry, I was initially reluctant to make this change because I wanted players rocketjumping from floor to floor, but then it suddenly occurred to me: I never actually tested to see if that was possible with my current floor heights. Upon testing, I soon discovered I would have to make the floors much shorter to allow this mechanic. I proceeded to duplicate my map to create a test version with shorter floors, but that proved to make the map far too small. So, my one major objection to my playtester's suggestion aside, I decided to heed their advice and swap out the rocket launcher for the grenade launcher. As a result, I also had to add skip brushes (as func_walls) to all of my wall pillars, because I soon discovered that shooting a grenade between a pillar and a wall causes an ungodly buzzing noise to occur for several seconds until the grenade explodes.
+
 **Before:**
 ![top floor centerpiece before](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/based%20on%20feedback/top%20floor%20centerpiece%20before.PNG?raw=true)
+
 **After:**
 ![top floor centerpiece after](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/based%20on%20feedback/top%20floor%20centerpiece%20after.PNG?raw=true)
 
 Finally, I added some additional ammo pickups to the ground floor to grant it some more obvious strategic value. I toyed with the idea of adding more spawn points to the 2nd floor in response to my playtester who mistakenly thought that most players spawn on the ground, but ultimately I decided it was best to chalk that up to unfortunate luck and leave the spawns as they are. Instead, I hope these additional pickups will make it more obvious that the ground floor is _the_ place to be for restocking ammo.
+
 **Before:**
 ![ground floor before](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/based%20on%20feedback/ground%20floor%20before.PNG?raw=true)
+
 **After:**
 ![ground floor after](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/based%20on%20feedback/ground%20floor%20after.PNG?raw=true)
 
@@ -57,20 +63,25 @@ Finally, I added some additional ammo pickups to the ground floor to grant it so
 Now to go over some of the structural changes I made after the previous playtest session, some of which you may have already noticed in the previous entry.
 
 Firstly, to address the issue of the launcher being too easy to reach, I thought I'd try replacing the bridges with trains, a feature I learned about only recently.
+
 **Bridges = Before, Train = After**
 ![bridges = before, train = after](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/structural/bridge%20vs%20train.PNG?raw=true)
 After I had four trains up and running, I thought it'd be cool if, instead of conspicuous floating blocks, I turned them into trolleys running on rails. This would not only help restore suspension of disbelief (floating platforms are a little cartoonish for the dark tone I'm going for) but also grant an alternative to standing in one place while the train moves from one side to another: running on the rails. It took a considerable amount of time to figure out how to make groups of brushes into func_trains, but eventually I found a way.
 ![trolleys](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/structural/trolleys.PNG?raw=true)
 
 Secondly, I decided to slightly modify the ground floor pedestal so that, instead of the pyramids extending past the stairs, they now end where the stairs do, creating a less jagged look. However, this led to a problem related to how the Quake Engine handles slants. If a player stood just on the edge between the stairs and the slant, it would create this very unsatisfying camera effect. As a result, I decided to add clip brushes that mimic the old pedestal geometry, so that now players will see a nice-looking smooth pedestal but Quake's physics engine will treat it as a jagged, not-so-nice looking one.
+
 **Before:**
 ![pedestal before](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/structural/pedestal%20before.PNG?raw=true)
+
 **After:**
 ![pedestal after](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/structural/pedestal%20after.PNG?raw=true)
 
 Finally, I decided to add some extra pillars to the top floor just for the sake of adding some design flavor. The top floor was previously the most structurally boring of the three levels, in my opinion, simply because the catwalk was so flat and featureless. This also allows the top floor to fit the first and second floors better thematically, since it was previously the only floor not to have pillars.
+
 **Before:**
 ![top floor pillars before](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/structural/top%20floor%20pillars%20before.PNG?raw=true)
+
 **After:**
 ![top floor pillars after](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/structural/top%20floor%20pillars%20after.PNG?raw=true)
 You can also see in this image some of those skip brushes I mentioned in the previous entry. As previously mentioned, those are there for all pillars that are against walls because otherwise, players can shoot grenades between pillars and walls and cause egregiously annoying noises to happen.
