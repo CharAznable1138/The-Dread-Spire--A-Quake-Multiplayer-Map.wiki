@@ -2,18 +2,26 @@
 
 When it came to brainstorming ideas for what my first Quake multiplayer map ought to be like, I pretty much went with the first idea that sprang to mind. For some reason, I've always been fascinated by the idea of creating levels themed around the "dark tower" aesthetic. In addition, Quake seemed like a perfect setting in which to realize this vision since it already has dark fantasy themes in its visuals. To be totally honest, the prospect of balancing a setup like this around such a small player count as 2-4 does worry me a little, but I think as long as I make sure it's a relatively small tower with no more than 3 floors, it should be fine. Going beyond 2 floors is risky because it creates the possibility that, even in a full 4-player match, one player will have an entire floor to himself, but I'm electing for now to take the risk of having a 3rd level in order to fit the tower theme.
 
+***
+
 **Entry 2: October 6th, 2020**
 
 As of this evening I've completed my first draft of a 2D top-down map to visualize the general layout. Several of the finer details have not yet been decided; I included several thin, rectangular obstructions as placeholders where properly thought-out cover will go later. For now, you can imagine them as "sandbags". I also included a legend to indicate some objects I opted to label rather than attempt to draw accurately. For example, instead of drawing what an armor pickup would actually look like, I drew a box with an "A" in it and the legend informs you that "A" represents "armor pickup". Full disclosure, I expect this design will have to be thoroughly revised at least once before production proper can begin, this really was just a quick, messy mock-up. I tried to account for balance as best I could but, for right now, it's very rough and definitely needs a second opinion.
+
+***
 
 **Entry 3: October 13th, 2020**
 
 I spent the better part of yesterday evening creating a basic greyboxed version of the floor plan from last week, and a little while today adding the last few touches. Basically, yesterday evening I created a three-story tower, populated it with pillars, platforms and bridges between the platforms in the areas indicated by the floor plan, and littered it with pickups in places which felt appropriate. One departure from the original floor plan is I decided to put the weapon pickups on the platforms on the second floor rather than on the ground on the first floor, as this makes them slightly harder to get to. Today I modified my bridges to give them a little dip in the middle, because the way I'm currently envisioning it, I want them to look like rickety wooden bridges. I also decided that the third floor's bridges should be noticeably thinner than the second floor's bridges to make sure the Rocket Launcher is as difficult to get to as possible. I also tried to fine-tune my ammo placement to prevent camping; shell pickups are situated far away from the super shotgun and likewise for the nailgun and the spike pickups. I'm going to record a short video showcasing all of this soon. When that video is done, you will find a link to it in Entry 4.
 
+***
+
 **Entry 4: October 13th, 2020**
 
 I have finished recording the video mentioned in my previous entry, and will now provide a link as promised.
  [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=3uzFUGdZQVk)](https://youtu.be/3uzFUGdZQVk)
+
+***
 
 **Entry 5: October 19th, 2020**
 
@@ -29,6 +37,8 @@ It may also be worth looking into adding some additional spawn points on the hig
 
 In summary, my key takeaways from the playtest session are make the rocket launcher harder to get to, make the ground floor more interesting, and maybe put more spawnpoints in places other than the ground floor to avoid giving the false impression that most people spawn down there.
 ![Results of the Microsoft Form for playtest feedback](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/survey%20results%20complete.png?raw=true)
+
+***
 
 **Entry 6: October 20th, 2020**
 
@@ -57,6 +67,8 @@ Finally, I added some additional ammo pickups to the ground floor to grant it so
 
 **After:**
 ![ground floor after](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/based%20on%20feedback/ground%20floor%20after.PNG?raw=true)
+
+***
 
 **Entry 7: October 20th, 2020**
 
