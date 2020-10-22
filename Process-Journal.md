@@ -97,3 +97,10 @@ Finally, I decided to add some extra pillars to the top floor just for the sake 
 **After:**
 ![top floor pillars after](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/structural/top%20floor%20pillars%20after.PNG?raw=true)
 You can also see in this image some of those skip brushes I mentioned in the previous entry. As previously mentioned, those are there for all pillars that are against walls because otherwise, players can shoot grenades between pillars and walls and cause egregiously annoying noises to happen.
+
+***
+
+Entry 8: October 21st, 2020
+
+There was one last structural change I forgot to make yesterday that I decided to make today: windows. I tried my best to make them look as church-y as possible, to fit the Dread Spire's gothic atmosphere I'm envisioning.
+![windows](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/structural/windows.PNG?raw=true)
