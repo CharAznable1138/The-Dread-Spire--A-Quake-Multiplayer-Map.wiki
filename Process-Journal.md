@@ -105,3 +105,10 @@ You can also see in this image some of those skip brushes I mentioned in the pre
 There was one last structural change I forgot to make yesterday that I decided to make today: windows. I tried my best to make them look as church-y as possible, to fit the Dread Spire's gothic atmosphere I'm envisioning.
 
 ![windows](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/alpha%20dreadspire%20changes/structural/windows.PNG?raw=true)
+
+***
+
+**Entry 9: October 24th, 2020**
+
+Last Thursday, October 22nd, marked the final playtest session before completion. This time the reviews weren't quite so raving as last time. I've already made some adjustments based on the feedback, which you will see in my next entry. For now, here are the results of the final playtest session:
+![alpha playtest survey results](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/survey%20results%20alpha.png?raw=true)
