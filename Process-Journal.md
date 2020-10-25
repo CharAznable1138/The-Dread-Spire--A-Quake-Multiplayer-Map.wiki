@@ -111,4 +111,47 @@ There was one last structural change I forgot to make yesterday that I decided t
 **Entry 9: October 24th, 2020**
 
 Last Thursday, October 22nd, marked the final playtest session before completion. This time the reviews weren't quite so raving as last time. I've already made some adjustments based on the feedback, which you will see in my next entry. For now, here are the results of the final playtest session:
+
 ![alpha playtest survey results](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/survey%20results%20alpha.png?raw=true)
+
+***
+
+**Entry 10: October 24th, 2020**
+
+Today I added quite a few new textures to my map (though it's still not finished being textured and the lighting is still just the same temp. lighting I've had since the greybox phase), but let's start with the changes I made last Thursday shortly after the playtest session. Ignore the texture changes for now, I will be discussing those later in this entry. What I did on Thursday is highlighted in red.
+
+![new ground floor pickups](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/oct%2024%20changes/new%20ground%20floor%20pickups.PNG?raw=true)
+
+The most immediately noticeable change is that the centerpiece of the pedestal, once the map's lone health pack, has been replaced with red armor. Notice that there are now health packs in all four corners (the fourth corner isn't visible in this image, but take my word for it). This is because one of my latest playtesters noted that there didn't seem to be enough health packs on the map, and this told me that health should be relatively accessible and not a hotly contested centerpiece.
+
+Thus, I decided to replace the pedestal's prize with something I hope will be more uniquely valuable, while making health a more common resource. 
+
+Notice also that there are now far more ammo pickups surrounding the pillars. This is to compensate for the ammo I had to remove from the corners to make way for the extra healthpacks, but also to make the ground floor generally more appealing, since another complaint I got from my last playtest was that the ground floor simply wasn't worth visiting except for health.
+
+Another change I made based on that playtest was adding some walls to my staircases to act as new cover options.
+
+![new staircase cover](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/oct%2024%20changes/new%20staircase%20cover.PNG?raw=true)
+
+None of my playtesters specifically asked for this, this is more based on my own observation. It seemed as if there generally weren't enough cover options, so I thought this small change might improve matters somewhat. It also serves as a moment of respite for players trying to make their way to the top floor. Lower flights of staircases leave them wide open, but the upper flights are now relatively safe, giving climbers a chance to breathe before making the next stretch.
+
+This concludes the changes I made to my map on Thursday, October 22nd. I will now move on to discussing the texture changes I implemented today, October 24th.
+
+![new textures](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/oct%2024%20changes/new%20wall+floor+ceiling+pillar+skybox%20textures%20+%20new%20window%20skip%20brushes.PNG?raw=true)
+![new textures, part 2](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/oct%2024%20changes/new%20tiny%20pillar%20textures.PNG?raw=true)
+
+Between these two images, you should be able to see all the new textures I implemented this week: the floor, the walls, the ceiling, the skyboxes, the large pillars, the medium pillars, the small pillars, and the bridges. 
+
+You will also notice that there are now skip brushes adorning the windows. This is because I noticed during one of my tests that launching grenades into the new skybox textures causes odd splashing noises to happen, so these new brushes prevent that. 
+
+As for the textures themselves, I'm hoping to invoke the feeling of an evil wizard's tower, the likes of which might be seen in a Dracula or Lord of the Rings film. 
+
+I was going to also texture the catwalks today but I couldn't find one that fit the theme I'm going for without blending in too well to the point of being boring, so I'm putting it off for now.
+
+You may or may not have noticed that the corners now have steel beams. This is to hide the strange way in which the brick textures align.
+
+![corner before](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/oct%2024%20changes/corner%20before.PNG?raw=true)
+![corner after](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/oct%2024%20changes/corner%20after.PNG?raw=true)
+
+Notice how the bricks appear to bend in on themselves when they reach the corner. This obviously makes no sense but, try as I did, I couldn't seem to get them to line up correctly, and so I decided implementing a steel beam would hide the oddity under the clever guise of providing extra design flavor.
+
+This concludes the changes I made today. Rest assured there will be more before the map is completed, which is currently planned to happen by next Thursday, October 29th.
