@@ -155,3 +155,41 @@ You may or may not have noticed that the corners now have steel beams. This is t
 Notice how the bricks appear to bend in on themselves when they reach the corner. This obviously makes no sense but, try as I did, I couldn't seem to get them to line up correctly, and so I decided implementing a steel beam would hide the oddity under the clever guise of providing extra design flavor.
 
 This concludes the changes I made today. Rest assured there will be more before the map is completed, which is currently planned to happen by next Thursday, October 29th.
+
+***
+
+**Entry 11: October 25th, 2020**
+
+Today I finished texturing the map. To begin with, most of the changes I made are visible in this screenshot:
+
+![several new textures](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/oct%2025%20changes/new%20pillar%20trim%20+%20stair%20texture%20+%20steel%20beam%20+%20wall%20texturing.PNG?raw=true)
+
+Notice how the large pillars now have trim. This is because, when I went to texture the platforms on the second floor, it occurred to me that they were too boxy, so I clipped off the edges. After then texturing them, I realize the pillars would look a lot better if this change were mirrored on bottom as well as on top. This then ballooned into giving top and bottom textures to all 12 large pillars in the map.
+
+Notice also that there are new steel beams in the corner where the staircase wall meets the main wall. This is because, when I decided the staircase walls would have the same texture as the main walls, it became necessary to add more steel beams to hide the same problem from yesterday, of bricks seeming to fold in on themselves.
+
+Notice also that the stairs are now textured. This was by far the hardest part of the texturing process so far because it took me forever to find a texture that stands out enough that players can tell it apart from the wall, but not stand out _too_ much to the point where it would've clashed with the general aesthetic. I finally settled on this dark brown, rocky texture that serves my purposes well.
+
+Finally, notice that the catwalks have now been textured. You will see the upper catwalk in more detail in the next screenshot.
+
+![new train + upper catwalk textures](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/oct%2025%20changes/new%20train%20texture%20+%20upper%20catwalk%20texture.PNG?raw=true)
+
+Notice that the texture atop the upper catwalk does not match the texture beneath, which you saw in the previous screenshot. In the interest of making the map look good from all angles, it became clear that this would have to be the case. I wanted the upper catwalk to be noticeably more decayed than the lower to match the bloodier pillars and, more importantly, the fact that this floor contains the hotly contested grenade launcher pickup, but reflecting this across all faces caused the view from below to suffer greatly. As such, I found two sister textures, one with decay and one without, and made it so that the decayed texture occupied all faces except the underside, which would appear cleaner. Since dirt settles from above, I figure this makes logically as well.
+
+Notice also that the trains and their rails have now been textured. The wheels were a bit of a challenge but, as a happy coincidence, it turned out that there was a black, riveted metal texture where each rivet was exactly the right size to fit on my wheel brushes' circular faces, without having to resize the textures at all. For the other faces, I simply found a matching black metal texture without rivets.
+
+In addition, the central platform on which the Grenade Launcher lies has now been textured. This is the only texture that loudly stands out from the rest of the map's aesthetic. A risky choice, but one I think works when considering the context that the MacGuffin of the whole map lies here; it _should_ stand out harshly from everything else.
+
+To close out this entry, let's have a look at some changes I made to the ground floor's pedestal, the last part of the map I textured.
+
+![new pedestal](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/oct%2025%20changes/new%20pedestal%20texture.PNG?raw=true)
+
+In addition to the new textures, notice that the clip brushes which once surrounded the corner pyramids are gone, and that said pyramids have now collectively been made into a "func_illusionary". Func_illusionary is essentially the opposite of a clip brush; instead of being invisible to the player but visible to the physics engine, it's invisible to the physics engine but visible to the player. This effectively means that the player can walk right through them as if they weren't there. Naturally, this could prove problematic, but if we take a look under the func_illusionary:
+
+![under the func_illusionary](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/oct%2025%20changes/under%20new%20func%20illusionary.PNG?raw=true)
+
+We find new corner staircases comprised of clip brushes. This is the once-and-for-all solution to the pedestal sliding problem I've been facing with this map since the greyboxing phase. No matter how I tried to manipulate the pyramids, it would always create a horrendously dissatisfying effect where, if the player ran right between the stairs and a pyramid, the physics would try to make them both climb stairs and slide at the same time.
+
+Now, I've finally arrived at the solution: a staircase that only the physics engine sees, enveloped by a pyramid that only the player sees. This perfectly achieves the desired effect of players being able to approach the pedestal from any angle without having to worry about sliding all over the place.
+
+This concludes the texturing phase of The Dread Spire's development. Now all that remains is to light it (lighting is present already, but the current lighting is merely a quick-fix/hack-job designed to maximize visibility during greybox playtesting. Now it's time to take the lighting more seriously and come up with something worthy of the name "Dread Spire".
