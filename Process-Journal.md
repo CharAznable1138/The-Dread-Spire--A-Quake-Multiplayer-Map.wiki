@@ -192,4 +192,6 @@ We find new corner staircases comprised of clip brushes. This is the once-and-fo
 
 Now, I've finally arrived at the solution: a staircase that only the physics engine sees, enveloped by a pyramid that only the player sees. This perfectly achieves the desired effect of players being able to approach the pedestal from any angle without having to worry about sliding all over the place, while still maintaining an appearance of a nice-looking pedestal rather than an ugly all-way staircase.
 
-This concludes the texturing phase of The Dread Spire's development. Now all that remains is to light it (lighting is present already, but the current lighting is merely a quick-fix/hack-job designed to maximize visibility during greybox playtesting. Now it's time to take the lighting more seriously and come up with something worthy of the name "Dread Spire".
+This concludes the texturing phase of The Dread Spire's development. Now all that remains is to light it. 
+
+Technically lighting is present already, but the current lighting is merely a quick-fix/hack-job designed to maximize visibility during greybox playtesting. Now it's time to take the lighting more seriously and come up with something worthy of the name "Dread Spire".
