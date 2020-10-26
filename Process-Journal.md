@@ -221,3 +221,27 @@ So it turns out that illusory pyramid thing wasn't the "once-and-for-all solutio
 Aesthetically I'm not thrilled with making the ramps this much shorter than the steps, but functionally this works fine. Gone is the func_illusionary nonsense, now it's just a simple, structural pyramid that's enveloped by a staircase of clips. This way, not only will players see a pyramid yet be able to climb it like stairs, but also grenades passing through the stairs will bounce off the pyramid. Again, aesthetically this isn't my first choice, I really wanted the stairs to be more sunken in, but functionally this serves its purpose.
 
 Mark my words, the next time I make an entry in this journal, it _will_ be because I've finally moved on to lighting.
+
+***
+
+**Entry 13: October 26th, 2020**
+
+Today, I lit the ground floor area of Dread Spire. To begin with, here's a screenshot of what the ground floor now looks like running in the compiler.
+
+![first floor lit - compiler vers.](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/screenshots/oct%2026%20changes/first%20floor%20lit.png?raw=true)
+
+My idea here was to light important areas such as stairs and items while still keeping an overall gloomy mood by having the light still be mostly dim.
+
+For a better look at how this works mechanically, let's have a look at the editor.
+
+![first floor lit - editor vers.](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/screenshots/oct%2026%20changes/first%20floor%20lit%20-%20editor%20vers.PNG?raw=true)
+
+Notice how my staircases have been turned into func_groups, which are now being targeted by one light each. This allows uniquely bright lights to target important areas while the rest of the map maintains a dark tone.
+
+Finally, here's a closer look at the pillars, which are now func_details.
+
+![func_detail and phong](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/screenshots/oct%2026%20changes/func%20detail%20and%20phong.PNG?raw=true)
+
+Notice the "_phong" key with a value of 1. To be perfectly honest, I'm not 100% sure how this key works or why it's called "_phong", but someone suggested it in Dumptruck's Quake mapping Discord server and, according to Google, "phong lighting" basically forces Quake's light system to treat these objects as if they were curved, even though they are actually flat. This was necessary to do because, back when my pillars were just structural/"worldspawn" brushes, the lighting always caused ugly-looking harsh shadows no matter what the angle or intensity.
+
+This concludes my entry covering the lighting of the ground floor. Now, once the second and third floors have been lit, the Dread Spire will be officially complete.
