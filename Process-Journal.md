@@ -195,3 +195,15 @@ Now, I've finally arrived at the solution: a staircase that only the physics eng
 This concludes the texturing phase of The Dread Spire's development. Now all that remains is to light it. 
 
 Technically lighting is present already, but the current lighting is merely a quick-fix/hack-job designed to maximize visibility during greybox playtesting. Now it's time to take the lighting more seriously and come up with something worthy of the name "Dread Spire".
+
+***
+
+**Entry 12: October 25th, 2020**
+
+So it turns out that illusory pyramid thing wasn't the "once-and-for-all solution" after all. In fact it only caused a new problem: while testing my compiled map, I noticed that this new system allowed players to easily hide grenades inside the ramp, which is obviously a problem. I am determined that this will be the final change I make to the map before moving on to lighting:
+
+![new pedestal staircase (final, hopefully)](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/oct%2025%20changes/new%20pedestal%20stairs.PNG?raw=true)
+
+Aesthetically I'm not thrilled with making the ramps this much shorter than the steps, but functionally this works fine. Gone is the func_illusionary nonsense, now it's just a simple, structural pyramid that's enveloped by a staircase of clips. This way, not only will players see a pyramid yet be able to climb it like stairs, but also grenades passing through the stairs will bounce off the pyramid. Again, aesthetically this isn't my first choice, I really wanted the stairs to be more sunken in, but functionally this serves its purpose.
+
+Mark my words, the next time I make an entry in this journal, it _will_ be because I've finally moved on to lighting.
