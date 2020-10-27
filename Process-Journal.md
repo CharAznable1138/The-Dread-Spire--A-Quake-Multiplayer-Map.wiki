@@ -245,3 +245,17 @@ Finally, here's a closer look at the pillars, which are now func_details.
 Notice the "_phong" key with a value of 1. To be perfectly honest, I'm not 100% sure how this key works or why it's called "_phong", but someone suggested it in Dumptruck's Quake mapping Discord server and, according to Google, "phong lighting" basically forces Quake's light system to treat these objects as if they were curved, even though they are actually flat. This was necessary to do because, back when my pillars were just structural/"worldspawn" brushes, the lighting always caused ugly-looking harsh shadows no matter what the angle or intensity.
 
 This concludes my entry covering the lighting of the ground floor. Now, once the second and third floors have been lit, the Dread Spire will be officially complete.
+
+***
+
+**Entry 14: October 27th, 2020**
+
+Well, as of today, the Dread Spire is officially finished. I've finally lit the 2nd and 3rd floors, completing the map.
+
+![2nd and 3rd floors lit](https://github.com/CharAznable1138/The-Dread-Spire--A-Quake-Multiplayer-Map/blob/main/screenshots/2nd%20and%203rd%20floors%20lit.PNG?raw=true)
+
+As you can see, there are quite a lot of lights here. A few of them are my "main lights", if you will, doing the heavy lifting of providing ample light to large areas, but the vast majority of these lights are "fill lights", weaker lights designed to fill in some of the shadowy areas created by the main lights.
+
+In addition, torches mean "there is an object of interest here you might've otherwise overlooked." I came up with this system of visual language when, no matter how hard I tried to literally shine a spotlight on the weapon pickups on the second floor, it was just impossible to get them to stand out much from the map. I settled for the alternative of surrounding their platforms with torches, trusting that this would make them more eyecatching, causing players to hopefully notice the presence of weapon pickups.
+
+That being said, the process still isn't quite over yet. I will be recording a video walkthrough of the map later today and posting a link to that in my next and final journal entry.
