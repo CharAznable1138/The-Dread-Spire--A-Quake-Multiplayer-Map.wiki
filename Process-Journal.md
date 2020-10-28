@@ -259,3 +259,15 @@ As you can see, there are quite a lot of lights here. A few of them are my "main
 In addition, torches mean "there is an object of interest here you might've otherwise overlooked." I came up with this system of visual language when, no matter how hard I tried to literally shine a spotlight on the weapon pickups on the second floor, it was just impossible to get them to stand out much from the map. I settled for the alternative of surrounding their platforms with torches, trusting that this would make them more eyecatching, causing players to hopefully notice the presence of weapon pickups.
 
 That being said, the process still isn't quite over yet. I will be recording a video walkthrough of the map later today and posting a link to that in my next and final journal entry.
+
+***
+
+**Entry 15: October 27th, 2020**
+
+Well, this is it. The Dread Spire is complete and I just finished creating the video walkthrough. I'm glad to made it but ultimately I think it's very obviously someone's first map. I wish I would've changed the geometry more after the greyboxing phase, to grant more cover options and such. As it is, I like the layout okay, but I can't escape the feeling that it's a little too open. In addition, I think worry if I might've gone a little too far in making the ground floor by far the most dense with pickups. The intention was to give players a reason to come back down even after making it to the top and receiving the grenade launcher, but with so many pickups on the ground floor, will players even bother with the other two?
+
+In any case, the Dread Spire is what it is. You can find my video walkthrough here:
+
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=8suDk6QTsV0)](https://youtu.be/8suDk6QTsV0)
+
+Over and out.
